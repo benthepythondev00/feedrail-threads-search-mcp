@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "feedrail-threads-search": {
+      "command": "python3",
+      "args": ["/path/to/feedrail-threads-search-mcp/mcp_server.py"]
+    }
+  }
+}

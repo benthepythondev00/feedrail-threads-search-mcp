@@ -1,0 +1,50 @@
+{
+  "query": "mcp server",
+  "snapshot_date": "2026-12-25",
+  "records": [
+    {
+      "id": "THR-2026-12-25-01",
+      "username": "dev_ops_daily",
+      "posted_at": "2026-12-25T08:15:00Z",
+      "language": "en",
+      "text": "Shipping a zero-dependency Python MCP server for Threads search snapshots with CSV diff export.",
+      "likes": 48,
+      "replies": 9,
+      "reposts": 6,
+      "url": "https://www.threads.com/@dev_ops_daily/post/example-01"
+    },
+    {
+      "id": "THR-2026-12-25-02",
+      "username": "search_metrics_lab",
+      "posted_at": "2026-12-25T09:05:00Z",
+      "language": "en",
+      "text": "Comparing Threads keyword search exports: deduplicating repeated posts before loading into Notion saves hours.",
+      "likes": 72,
+      "replies": 14,
+      "reposts": 11,
+      "url": "https://www.threads.com/@search_metrics_lab/post/example-02"
+    },
+    {
+      "id": "THR-2026-12-25-01",
+      "username": "dev_ops_daily",
+      "posted_at": "2026-12-25T08:15:00Z",
+      "language": "en",
+      "text": "Shipping a zero-dependency Python MCP server for Threads search snapshots with CSV diff export.",
+      "likes": 48,
+      "replies": 9,
+      "reposts": 6,
+      "url": "https://www.threads.com/@dev_ops_daily/post/example-01"
+    },
+    {
+      "id": "THR-2026-12-25-03",
+      "username": "unrelated_bot_noise",
+      "posted_at": "2026-12-24T12:00:00Z",
+      "language": "es",
+      "text": "Publicacion de prueba sin relacion con la consulta.",
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "url": "https://www.threads.com/@unrelated_bot_noise/post/example-03"
+    }
+  ]
+}

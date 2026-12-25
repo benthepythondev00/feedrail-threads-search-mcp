@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/feedrail-threads-search-mcp",
+  "title": "FeedRail Threads Search MCP",
+  "description": "Offline Python stdlib JSON-RPC 2.0 MCP server for filtering, deduplicating, and CSV-diffing Meta Threads search snapshots with zero API keys.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/feedrail-threads-search-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://getfeedrail.com/store/packs/threads-search-mcp-pack",
+  "version": "1.0.0"
+}
